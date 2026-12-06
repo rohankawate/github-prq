@@ -1,2 +1,2 @@
 # github-prq
-this si a demo for github learning
+this is a demo for github learning.
